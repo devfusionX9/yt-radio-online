@@ -1,0 +1,23 @@
+
+# hiGit default rules
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+# Environment
+.env
+.env.*
+# Logs
+*.log
+# System
+.DS_Store
+Thumbs.db
+# Editors
+.idea/
+.vscode/
+*.swp
+# hiGit helper files
+hiGit-CMD-list.txt
+hiGit-START-HERE.txt
+/h
