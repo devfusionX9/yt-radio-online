@@ -1,6 +1,6 @@
 # residentPlayer
 
-Programm for broadcusting youtube live uadio chanels wo any shell
+Programm for broadcusting youtube live audio chanels wo any shell
 
 ## Installation
 
